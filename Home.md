@@ -1,4 +1,4 @@
-                    #       Find Laguna Beach Realtor to buy new Home
+                   #  Find Laguna Beach Realtor to buy new Home
 
 
 Everyone dreams of owning a beach house. The dream is to wake up and go to sleep to the sound of the
@@ -7,7 +7,7 @@ ocean waves. It becomes a place where people can escape to in this world of a fa
 
 A beach house can potentially be a place where your children make some of the greatest memories of
 
-your life. Laguna Beach with its number of beautiful beaches is the best place to start looking for ## Laguna
+your life. Laguna Beach with its number of beautiful beaches is the best place to start looking for ##  Laguna
 
 ## Beach homes for sale.
 
