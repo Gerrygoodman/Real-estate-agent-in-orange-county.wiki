@@ -7,7 +7,7 @@ To start with, you need to research the area in Laguna Beach where you are looki
 
 **Importance of Neighbors**
 
-This exercise will also help you determine the quality of the neighborhood. Your neighbors determine the quality of life you’ll spend in an area. They’ll help you get settled in if they are accommodating, if you get noisy neighbors who party a lot, the whole point of the beach house will be moot. If you have children, it’s important that they have friends to play with. Also, make sure that it’s not in a remote location. In case of an emergency, it becomes difficult to access a house in a remote location. So, only choose from those Laguna Beach homes for sale that has the above to offer.
+This exercise will also help you determine the quality of the neighborhood. Your neighbors determine the quality of life you’ll spend in an area. They’ll help you get settled in if they are accommodating, if you get noisy neighbors who party a lot, the whole point of the beach house will be moot. If you have children, it’s important that they have friends to play with. Also, make sure that it’s not in a remote location. In case of an emergency, it becomes difficult to access a house in a remote location. So, only choose from those [Laguna Beach homes for sale](http://www.gerrygoodman.com/pages/homes-for-sale-laguna-beach-569518) that has the above to offer.
 
 **Local Realtor offers Value for Money**
 
